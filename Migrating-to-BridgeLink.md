@@ -162,13 +162,32 @@ sudo chown -R bridgelinkuser:bridgelinkuser /opt/bridgelink
 ```
 
 ---
+### 17. Create BridgeLink Service
 
-### 17. Start New BridgeLink or Reboot
+```bash
+sudo bash -c "echo '[Unit]
+Description=BridgeLink
+After=network.target
+[Service]
+Type=forking
+User=bridgelinkuser
+Group=bridgelinkuser
+ExecStart=/opt/bridgelink/blservice start
+ExecStop=/opt/bridgelink/blservice stop
+ExecRestart=/opt/bridgelink/blservice restart
+TimeoutSec=60
+[Install]
+WantedBy=multi-user.target' > /usr/lib/systemd/system/bridgelink.service" 
+
+sudo systemctl enable bridgelink
+```
+
+### 18. Start New BridgeLink or Reboot
 
 Start the BridgeLink service or reboot the system:
 
 ```bash
-# Start service or reboot
+sudo systemctl start bridgelink
 ```
 
 
