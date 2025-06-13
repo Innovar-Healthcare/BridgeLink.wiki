@@ -1,14 +1,6 @@
 These instructions will guide you through the migration of Mirth Connect 4.5.2 to BridgeLink 4.5.3 on Linux and Windows
 
 # Linux
-# BridgeLink Linux Migration
-
-This document outlines the steps required for migrating BridgeLink on a Linux system.
-
----
-
-## Steps
-
 ### 1. Download BridgeLink Zip
 
 Use `wget` to download the BridgeLink zip file.  
