@@ -1,4 +1,9 @@
 These instructions will guide you through the migration of Mirth Connect 4.5.2 to BridgeLink 4.5.3 on Linux and Windows
+#Prerequisites
+Ensure your Mirth Connect Version is 4.5.2
+
+#Assumptions
+With these migration guides, assumptions are made on the location of directories. Please ensure the correct directory path.
 
 # Linux
 ### 1. Download BridgeLink Zip
