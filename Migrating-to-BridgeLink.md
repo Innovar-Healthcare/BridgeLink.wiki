@@ -197,4 +197,36 @@ sudo systemctl start bridgelink
 
 
 # Windows
-Coming soon ....
+### 1. Download BridgeLink Windows Installer
+Download the desired version from [here](https://www.innovarhealthcare.com/downloads)
+
+### 2. Install BridgeLink to the desired Directory
+Uncheck the box "Run BridgeLink" so that it does NOT launch at the end of installation. 
+
+### 3. Stop your existing Mirth Connect Server
+
+### 4. Copy mirth.properties from your original Mirth installation
+Copy mirth.properties from your current Mirth folder (C:\Program Files\Mirth Connect\conf) to the new Bridgelink conf folder (C:\Program Files\BridgeLink\conf)
+
+### 5. Copy and rename vmoptions files from your original Mirth installation
+Copy mcservice.vmoptions and mcserver.vmoptions from your current Mirth folder to the new Bridgelink folder (C:\Program Files\BridgeLink)
+* Rename them to blservice.vmoptions and blserver.vmoptions, respectively
+
+### 6. Copy appdata folder from your original Mirth installation
+Copy the appdata folder from your current Mirth folder to the new Bridgelink folder (C:\Program Files\BridgeLink)
+
+### 7. Copy mirth-cli-config.properties from your original Mirth installation
+Copy mirth-cli-config.properties from your current Mirth folder to the new Bridgelink conf folder (C:\Program Files\BridgeLink\conf)
+
+### 8. Copy any files in custom-lib from your original Mirth installation
+Copy all files from the custom-lib folder from your current Mirth folder (C:\Program Files\Mirth Connect\custom-lib) to the new Bridgelink  custom-lib folder (C:\Program Files\BridgeLink\custom-lib) 
+
+### 9. Copy plugins and Update plugin.xml version
+If you have commercial plugins installed for your current Mirth installation, please copy the appropriate extension folders to the new Bridgelink folder (C:\Program Files\BridgeLink\extensions) and make sure the new Bridgelink version (i.e. 4.5.3) is added in the plugin.xml
+
+### 10. Start BridgeLink Service
+Start the Bridgelink service and check the mirth.log file.
+
+***
+
+NOTE: Some references to "mirth" are maintained to ease migration between the two products.
